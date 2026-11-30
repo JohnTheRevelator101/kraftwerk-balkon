@@ -13,7 +13,7 @@
       ? 'Der Anschluss erfolgt über eine Energiesteckvorrichtung (Einspeisesteckdose), die von einer Elektrofachkraft installiert wird.'
       : 'Der Anschluss erfolgt über eine vorhandene, fest installierte Steckdose.';
     var typ = $('typ') ? $('typ').value : 'std';
-    var groesse = typ === 'kompakt' ? ' Es handelt sich um kompakte Module mit je ca. 116 × 77 cm und ca. 6–8 kg und damit deutlich leichter als übliche Module.' : '';
+    var groesse = typ === 'flex' ? ' Es handelt sich um flexible, sehr leichte Module ohne Glas, die nach den Vorgaben des Herstellers befestigt werden.' : typ === 'kompakt' ? ' Es handelt sich um kompakte Module mit je ca. 116 × 77 cm und ca. 6–8 kg und damit deutlich leichter als übliche Module.' : '';
     var bohr = $('bohr').value === 'nein' ? 'Bohrungen in Fassade oder Brüstung sind nicht vorgesehen.' : 'Die genaue Befestigung stimme ich gern vorab mit Ihnen ab.';
     var L = [];
     L.push(v('name', '[Dein Name]'));
